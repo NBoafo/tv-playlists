@@ -60,6 +60,15 @@ def logo(team):
     return team.get("logo")
 
 
+def colour(team, fallback):
+    """The club's main colour as 6 hex digits; its second colour when the main one is near white."""
+    c = (team.get("color") or "").strip("#")
+    alt = (team.get("alternateColor") or "").strip("#")
+    if len(c) == 6 and int(c[0:2], 16) + int(c[2:4], 16) + int(c[4:6], 16) > 690 and len(alt) == 6:
+        c = alt
+    return c if len(c) == 6 else fallback
+
+
 def parse_date(s):
     s = s.replace("Z", "+00:00")
     if len(s) == 22 and s[16] == "+":  # 2026-10-31T15:00+00:00 (no seconds)
@@ -94,6 +103,8 @@ def main(out):
                     "away": away.get("shortDisplayName") or away.get("displayName"),
                     "homeLogo": logo(home),
                     "awayLogo": logo(away),
+                    "homeColor": colour(home, "6CABDD"),
+                    "awayColor": colour(away, "8A8F99"),
                     "kickoff": int(when.timestamp() * 1000),
                     "venue": ((c.get("venue") or {}).get("fullName")),
                     "broadcast": [{"country": a, "where": b} for a, b in BROADCAST.get(comp, [])],
