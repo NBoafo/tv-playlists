@@ -28,7 +28,7 @@ def norm(name):
 
 
 def load_guides(folder):
-    now = datetime.datetime.utcnow()
+    now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
     start = (now - datetime.timedelta(hours=6)).strftime("%Y%m%d%H%M%S")
     end = (now + datetime.timedelta(days=3)).strftime("%Y%m%d%H%M%S")
     chans, by_name, progs = {}, {}, {}
@@ -41,9 +41,9 @@ def load_guides(folder):
                         chans[cid] = el
                         for d in el.findall("display-name"):
                             if len(norm(d.text)) >= 3:
-                                by_name.setdefault(norm(d.text), cid)
+                                by_name.setdefault(norm(d.text), []).append(cid)
                         if len(norm(cid.split(".")[0])) >= 3:
-                            by_name.setdefault(norm(cid.split(".")[0]), cid)
+                            by_name.setdefault(norm(cid.split(".")[0]), []).append(cid)
                     else:
                         el.clear()
                 elif el.tag == "programme":
@@ -53,6 +53,19 @@ def load_guides(folder):
         except Exception as e:
             print("skipped", path, e)
     return chans, by_name, progs
+
+
+def pick(ids, country):
+    if not ids:
+        return None
+    for cid in ids:
+        if country and cid.lower().endswith("." + country):
+            return cid
+    for pref in ("us", "uk"):
+        for cid in ids:
+            if cid.lower().endswith("." + pref):
+                return cid
+    return ids[0]
 
 
 def main(folder, out, playlists):
@@ -70,7 +83,11 @@ def main(folder, out, playlists):
             tid = (re.search(r'tvg-id="([^"]*)"', line) or [None, ""])[1]
             name = (re.search(r'tvg-name="([^"]*)"', line) or [None, ""])[1] or line.split(",", 1)[-1]
             nm, shown = norm(name), norm(line.split(",", 1)[-1])
-            cid = tid if tid in chans else (by_name.get(nm) if len(nm) >= 3 else None) or (by_name.get(shown) if len(shown) >= 3 else None)
+            # Same channel name in several countries (Bloomberg US, UK, Australia): prefer this channel's country.
+            country = (re.search(r'tvg-country="([^"]*)"', line) or [None, ""])[1].lower()
+            country = {"gb": "uk"}.get(country, country) or (tid.rsplit(".", 1)[-1].lower() if "." in tid else "")
+            cid = tid if tid in chans else pick(by_name.get(nm) if len(nm) >= 3 else None, country) \
+                or pick(by_name.get(shown) if len(shown) >= 3 else None, country)
             if not cid:
                 continue
             matched += 1
