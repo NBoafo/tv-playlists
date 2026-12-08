@@ -1,5 +1,5 @@
 {
- "updated": 1796763517966,
+ "updated": 1796764032109,
  "matches": [
   {
    "id": "401915285",
@@ -8,6 +8,8 @@
    "away": "Man City",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1796760000000,
    "venue": "Spotify Camp Nou",
    "broadcast": [
@@ -40,6 +42,8 @@
    "away": "Chelsea",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1797096600000,
    "venue": "Etihad Stadium",
    "broadcast": [
@@ -68,6 +72,8 @@
    "away": "Bradford",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1797364800000,
    "venue": "Etihad Stadium",
    "broadcast": [
@@ -88,6 +94,8 @@
    "away": "Hull",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1797692400000,
    "venue": "Etihad Stadium",
    "broadcast": [
@@ -116,6 +124,8 @@
    "away": "Man City",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1798315200000,
    "venue": "St. James' Park",
    "broadcast": [
@@ -144,6 +154,8 @@
    "away": "Man City",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1798575300000,
    "venue": "Hill Dickinson Stadium",
    "broadcast": [
@@ -172,6 +184,8 @@
    "away": "Spurs",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1798993800000,
    "venue": "Etihad Stadium",
    "broadcast": [
@@ -200,6 +214,8 @@
    "away": "Man City",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1799266500000,
    "venue": "Elland Road",
    "broadcast": [
@@ -228,6 +244,8 @@
    "away": "Man City",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1799506800000,
    "venue": "St James Park",
    "broadcast": [
@@ -248,6 +266,8 @@
    "away": "Nottm Forest",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
    "kickoff": 1800111600000,
    "venue": "Etihad Stadium",
    "broadcast": [
