@@ -1,0 +1,34 @@
+name: City fixtures
+
+# Every 6 hours (kick-off times and new cup draws), whenever the script changes, and on demand.
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/city.py", ".github/workflows/city.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build city.json
+        run: python3 scripts/city.py city.json
+      - name: Publish
+        run: |
+          git config user.name "playlist-bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add city.json
+          git commit -m "City fixtures $(date -u +%F)" || { echo "No changes"; exit 0; }
+          git pull --rebase -q origin main
+          git push

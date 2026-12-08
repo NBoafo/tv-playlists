@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -51,5 +55,6 @@ jobs:
           git config user.name "playlist-bot"
           git config user.email "playlist-bot@users.noreply.github.com"
           git add free-tv.m3u music-sports.m3u ghana.m3u epg.xml.gz
-          git commit -m "Refresh playlists $(date -u +%F)" || echo "No changes"
+          git commit -m "Refresh playlists $(date -u +%F)" || { echo "No changes"; exit 0; }
+          git pull --rebase -q origin main
           git push
