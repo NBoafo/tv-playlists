@@ -9,8 +9,8 @@ import sys
 
 import re
 
-# Free-TV marks country-locked channels with Ⓖ. The VPN is a US one, so locked channels from
-# anywhere else (BBC is UK-only) can never play: leave them out.
+# Free-TV marks country-locked channels with Ⓖ. The VPN is a US one, so channels locked to
+# anywhere else (BBC is UK-only) go in their own "UK (VPN)" folder until there's a UK tunnel.
 VPN_COUNTRY = "US"
 MARKS = re.compile(r"\s*[\u24b6-\u24e9]")  # the circled letters Free-TV puts in names
 
@@ -28,10 +28,12 @@ def main(src, dst):
             group = g[1].split('"', 1)[0] if len(g) > 1 else ""
             keep = group in KEEP
             country = (re.search(r'tvg-country="([^"]*)"', line) or [None, ""])[1]
-            if keep and "\u24bc" in line and country != VPN_COUNTRY:
-                keep = False
             if keep:
                 head, name = line.rsplit(",", 1)
+                if "\u24bc" in line and country != VPN_COUNTRY:
+                    # Locked to a country the VPN can't reach yet (BBC is UK-only): its own folder.
+                    label = {"GB": "UK", "AU": "Australia", "CA": "Canada", "IE": "Ireland", "NZ": "New Zealand"}.get(country, country or "Other")
+                    head = re.sub(r'group-title="[^"]*"', 'group-title="%s (VPN)"' % label, head)
                 out.append(head + "," + MARKS.sub("", name).strip())
         elif line.startswith("#"):
             if keep:
