@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/NBoafo/tv-playlists/main/epg.xml.gz"
 #EXTINF:-1 tvg-id="APTV.gh" tvg-name="AP TV" tvg-logo="https://i.imgur.com/Oky18bX.png" group-title="Ghana",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="G-eye TV" group-title="Ghana",G-eye TV
