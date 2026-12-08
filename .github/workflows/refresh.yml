@@ -38,10 +38,18 @@ jobs:
           python3 scripts/clean.py src/music-sports.m3u music-sports.m3u
           python3 scripts/clean.py src/ghana.m3u ghana.m3u
 
+      - name: Build one small TV guide for these channels
+        run: |
+          mkdir -p guides
+          for g in UK1 US1 US_SPORTS1 CA1 AU1 IE1 NZ1 ALJAZEERA1 NG1 ZA1 KE1 PLEX1 RAKUTEN_EN1 DISTROTV1 RALLY_TV1 DELUXEMUSIC1; do
+            curl -fsSL --max-time 300 -o guides/$g.xml.gz https://epgshare01.online/epgshare01/epg_ripper_$g.xml.gz || echo "no guide $g"
+          done
+          python3 scripts/epg.py guides epg.xml.gz free-tv.m3u music-sports.m3u ghana.m3u
+
       - name: Publish
         run: |
           git config user.name "playlist-bot"
           git config user.email "playlist-bot@users.noreply.github.com"
-          git add free-tv.m3u music-sports.m3u ghana.m3u
+          git add free-tv.m3u music-sports.m3u ghana.m3u epg.xml.gz
           git commit -m "Refresh playlists $(date -u +%F)" || echo "No changes"
           git push
