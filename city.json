@@ -1,0 +1,273 @@
+{
+ "updated": 1796763517966,
+ "matches": [
+  {
+   "id": "401915285",
+   "competition": "Champions League",
+   "home": "Barcelona",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "kickoff": 1796760000000,
+   "venue": "Spotify Camp Nou",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "TNT Sports or Prime Video"
+    },
+    {
+     "country": "Ireland",
+     "where": "Prime Video, Virgin Media or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "Paramount+ or CBS"
+    },
+    {
+     "country": "Canada",
+     "where": "DAZN"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401878742",
+   "competition": "Premier League",
+   "home": "Man City",
+   "away": "Chelsea",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "kickoff": 1797096600000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401932185",
+   "competition": "League Cup",
+   "home": "Man City",
+   "away": "Bradford",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+   "kickoff": 1797364800000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports"
+    },
+    {
+     "country": "US",
+     "where": "Paramount+"
+    }
+   ]
+  },
+  {
+   "id": "401879199",
+   "competition": "Premier League",
+   "home": "Man City",
+   "away": "Hull",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "kickoff": 1797692400000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401878732",
+   "competition": "Premier League",
+   "home": "Newcastle",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "kickoff": 1798315200000,
+   "venue": "St. James' Park",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401879192",
+   "competition": "Premier League",
+   "home": "Everton",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "kickoff": 1798575300000,
+   "venue": "Hill Dickinson Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401879180",
+   "competition": "Premier League",
+   "home": "Man City",
+   "away": "Spurs",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "kickoff": 1798993800000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401879171",
+   "competition": "Premier League",
+   "home": "Leeds",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "kickoff": 1799266500000,
+   "venue": "Elland Road",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401938981",
+   "competition": "FA Cup",
+   "home": "Exeter",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "kickoff": 1799506800000,
+   "venue": "St James Park",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "BBC or ITV"
+    },
+    {
+     "country": "US",
+     "where": "ESPN+"
+    }
+   ]
+  },
+  {
+   "id": "401878722",
+   "competition": "Premier League",
+   "home": "Man City",
+   "away": "Nottm Forest",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "kickoff": 1800111600000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  }
+ ]
+}
