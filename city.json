@@ -1,40 +1,6 @@
 {
- "updated": 1796764032109,
+ "updated": 1796817342112,
  "matches": [
-  {
-   "id": "401915285",
-   "competition": "Champions League",
-   "home": "Barcelona",
-   "away": "Man City",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "homeColor": "6CABDD",
-   "awayColor": "8A8F99",
-   "kickoff": 1796760000000,
-   "venue": "Spotify Camp Nou",
-   "broadcast": [
-    {
-     "country": "UK",
-     "where": "TNT Sports or Prime Video"
-    },
-    {
-     "country": "Ireland",
-     "where": "Prime Video, Virgin Media or Premier Sports"
-    },
-    {
-     "country": "US",
-     "where": "Paramount+ or CBS"
-    },
-    {
-     "country": "Canada",
-     "where": "DAZN"
-    },
-    {
-     "country": "Australia",
-     "where": "Stan Sport"
-    }
-   ]
-  },
   {
    "id": "401878742",
    "competition": "Premier League",
@@ -282,6 +248,40 @@
     {
      "country": "US",
      "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401915274",
+   "competition": "Champions League",
+   "home": "Lens",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
+   "kickoff": 1800475200000,
+   "venue": "Stade Bollaert-Delelis",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "TNT Sports or Prime Video"
+    },
+    {
+     "country": "Ireland",
+     "where": "Prime Video, Virgin Media or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "Paramount+ or CBS"
+    },
+    {
+     "country": "Canada",
+     "where": "DAZN"
     },
     {
      "country": "Australia",
