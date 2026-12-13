@@ -1,36 +1,6 @@
 {
- "updated": 1797069213694,
+ "updated": 1797137505921,
  "matches": [
-  {
-   "id": "401878742",
-   "competition": "Premier League",
-   "home": "Man City",
-   "away": "Chelsea",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "homeColor": "6CABDD",
-   "awayColor": "8A8F99",
-   "kickoff": 1797096600000,
-   "venue": "Etihad Stadium",
-   "broadcast": [
-    {
-     "country": "UK",
-     "where": "Sky Sports or TNT Sports"
-    },
-    {
-     "country": "Ireland",
-     "where": "Sky Sports or Premier Sports"
-    },
-    {
-     "country": "US",
-     "where": "NBC, Peacock or USA Network"
-    },
-    {
-     "country": "Australia",
-     "where": "Stan Sport"
-    }
-   ]
-  },
   {
    "id": "401932185",
    "competition": "League Cup",
@@ -282,6 +252,36 @@
     {
      "country": "Canada",
      "where": "DAZN"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401879164",
+   "competition": "Premier League",
+   "home": "Brighton",
+   "away": "Man City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
+   "kickoff": 1800734400000,
+   "venue": "American Express Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
     },
     {
      "country": "Australia",
