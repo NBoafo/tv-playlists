@@ -1,36 +1,6 @@
 {
- "updated": 1797684172517,
+ "updated": 1797716310084,
  "matches": [
-  {
-   "id": "401879199",
-   "competition": "Premier League",
-   "home": "Man City",
-   "away": "Hull",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-   "homeColor": "6CABDD",
-   "awayColor": "8A8F99",
-   "kickoff": 1797692400000,
-   "venue": "Etihad Stadium",
-   "broadcast": [
-    {
-     "country": "UK",
-     "where": "Sky Sports or TNT Sports"
-    },
-    {
-     "country": "Ireland",
-     "where": "Sky Sports or Premier Sports"
-    },
-    {
-     "country": "US",
-     "where": "NBC, Peacock or USA Network"
-    },
-    {
-     "country": "Australia",
-     "where": "Stan Sport"
-    }
-   ]
-  },
   {
    "id": "401878732",
    "competition": "Premier League",
@@ -282,6 +252,40 @@
     {
      "country": "US",
      "where": "NBC, Peacock or USA Network"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401915352",
+   "competition": "Champions League",
+   "home": "Man City",
+   "away": "Sporting",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
+   "kickoff": 1801080000000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "TNT Sports or Prime Video"
+    },
+    {
+     "country": "Ireland",
+     "where": "Prime Video, Virgin Media or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "Paramount+ or CBS"
+    },
+    {
+     "country": "Canada",
+     "where": "DAZN"
     },
     {
      "country": "Australia",
