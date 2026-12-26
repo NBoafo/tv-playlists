@@ -1,36 +1,6 @@
 {
- "updated": 1798292373308,
+ "updated": 1798323714293,
  "matches": [
-  {
-   "id": "401878732",
-   "competition": "Premier League",
-   "home": "Newcastle",
-   "away": "Man City",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "homeColor": "6CABDD",
-   "awayColor": "8A8F99",
-   "kickoff": 1798315200000,
-   "venue": "St. James' Park",
-   "broadcast": [
-    {
-     "country": "UK",
-     "where": "Sky Sports or TNT Sports"
-    },
-    {
-     "country": "Ireland",
-     "where": "Sky Sports or Premier Sports"
-    },
-    {
-     "country": "US",
-     "where": "NBC, Peacock or USA Network"
-    },
-    {
-     "country": "Australia",
-     "where": "Stan Sport"
-    }
-   ]
-  },
   {
    "id": "401879192",
    "competition": "Premier League",
@@ -286,6 +256,36 @@
     {
      "country": "Canada",
      "where": "DAZN"
+    },
+    {
+     "country": "Australia",
+     "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401879154",
+   "competition": "Premier League",
+   "home": "Man City",
+   "away": "Arsenal",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
+   "kickoff": 1801413000000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports or TNT Sports"
+    },
+    {
+     "country": "Ireland",
+     "where": "Sky Sports or Premier Sports"
+    },
+    {
+     "country": "US",
+     "where": "NBC, Peacock or USA Network"
     },
     {
      "country": "Australia",
