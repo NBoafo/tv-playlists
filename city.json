@@ -1,36 +1,6 @@
 {
- "updated": 1798575882242,
+ "updated": 1798614602807,
  "matches": [
-  {
-   "id": "401879192",
-   "competition": "Premier League",
-   "home": "Everton",
-   "away": "Man City",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "homeColor": "6CABDD",
-   "awayColor": "8A8F99",
-   "kickoff": 1798575300000,
-   "venue": "Hill Dickinson Stadium",
-   "broadcast": [
-    {
-     "country": "UK",
-     "where": "Sky Sports or TNT Sports"
-    },
-    {
-     "country": "Ireland",
-     "where": "Sky Sports or Premier Sports"
-    },
-    {
-     "country": "US",
-     "where": "NBC, Peacock or USA Network"
-    },
-    {
-     "country": "Australia",
-     "where": "Stan Sport"
-    }
-   ]
-  },
   {
    "id": "401879180",
    "competition": "Premier League",
@@ -290,6 +260,28 @@
     {
      "country": "Australia",
      "where": "Stan Sport"
+    }
+   ]
+  },
+  {
+   "id": "401945377",
+   "competition": "League Cup",
+   "home": "Man City",
+   "away": "Everton",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "homeColor": "6CABDD",
+   "awayColor": "8A8F99",
+   "kickoff": 1801771200000,
+   "venue": "Etihad Stadium",
+   "broadcast": [
+    {
+     "country": "UK",
+     "where": "Sky Sports"
+    },
+    {
+     "country": "US",
+     "where": "Paramount+"
     }
    ]
   }
